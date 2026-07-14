@@ -3,7 +3,7 @@
     {
       "id": 1,
       "name": "Ava Mitchell",
-      "email": "ava.mitchell@edupulse.edu",
+      "email": "student@edupulse.edu",
       "grade": "A+",
       "percentage": 98.4,
       "attendance": 99.1,
@@ -56,7 +56,7 @@
       "email": "felix.n@edupulse.edu",
       "grade": "B-",
       "percentage": 79.5,
-      "attendance": 91,
+      "attendance": 91.0,
       "status": "average",
       "class": "Grade 10"
     },
@@ -199,6 +199,351 @@
       "voted": false,
       "timestamp": "45 mins ago",
       "answer": null
+    }
+  ],
+  "users": [
+    {
+      "email": "student@edupulse.edu",
+      "password": "student123",
+      "role": "student",
+      "name": "Ava Mitchell",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=100",
+      "profileId": 1
+    },
+    {
+      "email": "faculty@edupulse.edu",
+      "password": "faculty123",
+      "role": "faculty",
+      "name": "Dr. Sarah Jenkins",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=100",
+      "profileId": 1
+    }
+  ],
+  "assignments": [
+    {
+      "id": 1,
+      "title": "Fourier Series Analysis",
+      "description": "Compute and graph the Fourier series expansion of square and triangular wave functions. Include convergence analysis.",
+      "courseId": 1,
+      "courseTitle": "Advanced Calculus",
+      "dueDate": "2026-07-20",
+      "totalPoints": 100,
+      "status": "Pending",
+      "submissionText": "",
+      "submittedAt": "",
+      "grade": "",
+      "pointsAwarded": null,
+      "feedback": "",
+      "studentId": 1,
+      "facultyId": 1
+    },
+    {
+      "id": 2,
+      "title": "Multivariable Limits & Derivatives",
+      "description": "Complete all exercises in Chapter 4 on multivariable limits, continuity, and partial differential equations.",
+      "courseId": 1,
+      "courseTitle": "Advanced Calculus",
+      "dueDate": "2026-07-10",
+      "totalPoints": 100,
+      "status": "Graded",
+      "submissionText": "Here is my solutions document. I used delta-epsilon proofs for the limit evaluations and detailed step-by-step PDE partials.",
+      "submittedAt": "2026-07-09",
+      "grade": "A+",
+      "pointsAwarded": 98,
+      "feedback": "Outstanding derivation rigor. Your proofs are clean and the PDE analysis is flawless.",
+      "studentId": 1,
+      "facultyId": 1
+    },
+    {
+      "id": 3,
+      "title": "Quantum Tunneling Proofs",
+      "description": "Calculate transmission probabilities across finite rectangular potential barriers using the WKB approximation method.",
+      "courseId": 2,
+      "courseTitle": "Quantum Mechanics",
+      "dueDate": "2026-07-24",
+      "totalPoints": 100,
+      "status": "Submitted",
+      "submissionText": "Submitted WKB formulas for tunneling probabilities. Plotted transmission coefficient vs. barrier width.",
+      "submittedAt": "2026-07-12",
+      "grade": "",
+      "pointsAwarded": null,
+      "feedback": "",
+      "studentId": 1,
+      "facultyId": 1
+    }
+  ],
+  "leaveRequests": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "studentName": "Ava Mitchell",
+      "startDate": "2026-07-15",
+      "endDate": "2026-07-17",
+      "reason": "Attending national inter-university mathematics symposium to present paper.",
+      "status": "Pending"
+    },
+    {
+      "id": 2,
+      "studentId": 3,
+      "studentName": "Chloe Anderson",
+      "startDate": "2026-07-05",
+      "endDate": "2026-07-06",
+      "reason": "Family medical emergency.",
+      "status": "Approved"
+    }
+  ],
+  "timetable": [
+    {
+      "role": "student",
+      "roleId": 1,
+      "day": "Monday",
+      "slots": [
+        { "time": "09:00 AM - 10:30 AM", "subject": "Advanced Calculus", "instructor": "Dr. Sarah Jenkins", "room": "Room 402" },
+        { "time": "11:00 AM - 12:30 PM", "subject": "Quantum Mechanics", "instructor": "Prof. Richard Feynman", "room": "Lab A" },
+        { "time": "02:00 PM - 03:30 PM", "subject": "English Literature", "instructor": "Elena Rostova", "room": "Room 105" }
+      ]
+    },
+    {
+      "role": "student",
+      "roleId": 1,
+      "day": "Tuesday",
+      "slots": [
+        { "time": "09:00 AM - 10:30 AM", "subject": "Computational Math", "instructor": "Dr. Sarah Jenkins", "room": "Lab B" },
+        { "time": "01:00 PM - 02:30 PM", "subject": "Quantum Physics Seminar", "instructor": "Prof. Richard Feynman", "room": "Auditorium" }
+      ]
+    },
+    {
+      "role": "student",
+      "roleId": 1,
+      "day": "Wednesday",
+      "slots": [
+        { "time": "09:00 AM - 10:30 AM", "subject": "Advanced Calculus", "instructor": "Dr. Sarah Jenkins", "room": "Room 402" },
+        { "time": "11:00 AM - 12:30 PM", "subject": "Quantum Mechanics", "instructor": "Prof. Richard Feynman", "room": "Lab A" }
+      ]
+    },
+    {
+      "role": "student",
+      "roleId": 1,
+      "day": "Thursday",
+      "slots": [
+        { "time": "11:00 AM - 12:30 PM", "subject": "English Literature", "instructor": "Elena Rostova", "room": "Room 105" },
+        { "time": "02:00 PM - 03:30 PM", "subject": "Advanced Calculus Tutorial", "instructor": "Dr. Sarah Jenkins", "room": "Room 402" }
+      ]
+    },
+    {
+      "role": "student",
+      "roleId": 1,
+      "day": "Friday",
+      "slots": [
+        { "time": "09:00 AM - 10:30 AM", "subject": "Quantum Mechanics Lab", "instructor": "Prof. Richard Feynman", "room": "Lab A" },
+        { "time": "01:00 PM - 02:30 PM", "subject": "Weekly Progress Assessment", "instructor": "Dr. Sarah Jenkins", "room": "Room 402" }
+      ]
+    },
+    {
+      "role": "faculty",
+      "roleId": 1,
+      "day": "Monday",
+      "slots": [
+        { "time": "09:00 AM - 10:30 AM", "subject": "Advanced Calculus", "instructor": "Ava Mitchell", "room": "Room 402", "class": "Calculus Grade 12" },
+        { "time": "11:00 AM - 12:30 PM", "subject": "Quantum Mechanics", "instructor": "Ava Mitchell", "room": "Lab A", "class": "Quantum Grade 12" }
+      ]
+    },
+    {
+      "role": "faculty",
+      "roleId": 1,
+      "day": "Tuesday",
+      "slots": [
+        { "time": "09:00 AM - 10:30 AM", "subject": "Vector Algebra", "instructor": "Grade 11 Team", "room": "Room 301", "class": "Calculus Grade 11" }
+      ]
+    },
+    {
+      "role": "faculty",
+      "roleId": 1,
+      "day": "Wednesday",
+      "slots": [
+        { "time": "09:00 AM - 10:30 AM", "subject": "Advanced Calculus", "instructor": "Ava Mitchell", "room": "Room 402", "class": "Calculus Grade 12" }
+      ]
+    },
+    {
+      "role": "faculty",
+      "roleId": 1,
+      "day": "Thursday",
+      "slots": [
+        { "time": "02:00 PM - 03:30 PM", "subject": "Advanced Calculus Tutorial", "instructor": "Ava Mitchell", "room": "Room 402", "class": "Calculus Grade 12" }
+      ]
+    },
+    {
+      "role": "faculty",
+      "roleId": 1,
+      "day": "Friday",
+      "slots": [
+        { "time": "01:00 PM - 02:30 PM", "subject": "Weekly Progress Assessment", "instructor": "Ava Mitchell", "room": "Room 402", "class": "Calculus Grade 12" }
+      ]
+    }
+  ],
+  "announcements": [
+    {
+      "id": 1,
+      "title": "Annual Academic Symposium Schedule",
+      "content": "Official presentations for the Annual Symposium start from Monday. All math and physics students must clear schedules.",
+      "type": "Circular",
+      "category": "All",
+      "date": "2026-07-12",
+      "author": "Dr. Sarah Jenkins"
+    },
+    {
+      "id": 2,
+      "title": "Semester Examination Roster",
+      "content": "The final semester examinations timetable has been officially posted on the department board. Ensure fee clearances are settled.",
+      "type": "Urgent",
+      "category": "Student",
+      "date": "2026-07-10",
+      "author": "Academic Registrar"
+    },
+    {
+      "id": 3,
+      "title": "LMS System Maintenance",
+      "content": "The campus portal database will undergo minor updates on Sunday night between 12:00 AM and 03:00 AM. Services will be offline.",
+      "type": "Department",
+      "category": "All",
+      "date": "2026-07-09",
+      "author": "IT Services"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "title": "National AI & Robotics Symposium",
+      "description": "A 2-day technical symposium containing paper presentations, model showcases, and robotics competitions. Special keynote by Industry experts.",
+      "date": "2026-07-28",
+      "time": "09:00 AM - 05:00 PM",
+      "type": "Symposium",
+      "location": "Main Conference Hall"
+    },
+    {
+      "id": 2,
+      "title": "Rust Programming & Systems Security",
+      "description": "Learn memory safety patterns, concurrency constructs, and compiling production systems using Rust. Organized by open-source tech club.",
+      "date": "2026-07-20",
+      "time": "10:00 AM - 01:00 PM",
+      "type": "Workshop",
+      "location": "Seminar Lab C"
+    },
+    {
+      "id": 3,
+      "title": "EduPulse AI Campus Hackathon 2026",
+      "description": "A 36-hour sprint to build next-generation smart tools for campus systems. Category prizes for AI integration, UI design, and operational utility.",
+      "date": "2026-07-31",
+      "time": "Starts 08:00 AM (Fri)",
+      "type": "Hackathon",
+      "location": "Campus Incubation Hub"
+    }
+  ],
+  "subjects": [
+    {
+      "id": 1,
+      "title": "Advanced Calculus",
+      "code": "MATH-402",
+      "department": "Mathematics",
+      "semester": "Semester 1",
+      "credits": 4,
+      "enrolledCount": 8,
+      "syllabus": [
+        {
+          "moduleName": "Module 1: Limits & Continuity",
+          "chapters": [
+            { "name": "Delta-Epsilon Limit Proofs", "completed": true },
+            { "name": "Uniform Continuity Outline", "completed": true }
+          ]
+        },
+        {
+          "moduleName": "Module 2: Derivatives & Chain Rule",
+          "chapters": [
+            { "name": "PDE Partial Differential Equations", "completed": true },
+            { "name": "Chain Rule in Higher Dimensions", "completed": true }
+          ]
+        },
+        {
+          "moduleName": "Module 3: Double & Triple Integrals",
+          "chapters": [
+            { "name": "Polar Coordinates Integration", "completed": false },
+            { "name": "Riemann Integral Computations", "completed": false }
+          ]
+        }
+      ],
+      "materials": [
+        { "name": "Limits and Continuity Handout.pdf", "type": "PDF", "url": "https://example.com/math402/handout1.pdf", "date": "2026-07-01" },
+        { "name": "Multivariable PDEs Presentation.pptx", "type": "Presentation", "url": "https://example.com/math402/pde.pptx", "date": "2026-07-05" }
+      ],
+      "facultyId": 1
+    },
+    {
+      "id": 2,
+      "title": "Quantum Mechanics",
+      "code": "PHYS-301",
+      "department": "Physics",
+      "semester": "Semester 1",
+      "credits": 4,
+      "enrolledCount": 6,
+      "syllabus": [
+        {
+          "moduleName": "Module 1: Wave-Particle Duality",
+          "chapters": [
+            { "name": "Wave-packets and Dispersion", "completed": true },
+            { "name": "Heisenberg Uncertainty Principle", "completed": true }
+          ]
+        },
+        {
+          "moduleName": "Module 2: Schrödinger Equation",
+          "chapters": [
+            { "name": "Finite Potential Barrier Tunneling", "completed": true },
+            { "name": "WKB Approximation Theory", "completed": false }
+          ]
+        }
+      ],
+      "materials": [
+        { "name": "Wave Particle Lecture Slides.pdf", "type": "PDF", "url": "https://example.com/phys301/slides1.pdf", "date": "2026-07-02" }
+      ],
+      "facultyId": 1
+    }
+  ],
+  "classes": [
+    {
+      "id": 1,
+      "name": "Calculus Grade 12",
+      "department": "Mathematics",
+      "semester": "Semester 1",
+      "section": "A",
+      "subjectId": 1,
+      "subjectName": "Advanced Calculus",
+      "strength": 8,
+      "academicYear": "2026",
+      "classroom": "Room 402",
+      "credits": 4,
+      "students": [1, 2, 3, 5, 8],
+      "timetable": [
+        { "day": "Monday", "time": "09:00 AM - 10:30 AM", "room": "Room 402" },
+        { "day": "Wednesday", "time": "09:00 AM - 10:30 AM", "room": "Room 402" },
+        { "day": "Thursday", "time": "02:00 PM - 03:30 PM", "room": "Room 402" }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Quantum Grade 12",
+      "department": "Physics",
+      "semester": "Semester 1",
+      "section": "A",
+      "subjectId": 2,
+      "subjectName": "Quantum Mechanics",
+      "strength": 6,
+      "academicYear": "2026",
+      "classroom": "Lab A",
+      "credits": 4,
+      "students": [1, 2, 5, 6],
+      "timetable": [
+        { "day": "Monday", "time": "11:00 AM - 12:30 PM", "room": "Lab A" },
+        { "day": "Friday", "time": "09:00 AM - 10:30 AM", "room": "Lab A" }
+      ]
     }
   ]
 }
